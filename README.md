@@ -4,6 +4,9 @@ Most of what I do (approximately nothing) is on [Codeberg](https://codeberg.org/
 Please go there.
 
 
+My projects:
+ - [Needy Survival](https://codeberg.org/Zane1117/NeedySurvival): A mildly interesting mod for the game [Keep Talking and Nobody Explodes](https://store.steampowered.com/app/341800/Keep_Talking_and_Nobody_Explodes/)
+
 <!--
 **ZaneMCXVII/ZaneMCXVII** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
