@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hello
+
+Most of what I do (approximately nothing) is on [Codeberg](https://codeberg.org/Zane1117) now.
+Please go there.
+
 
 <!--
 **ZaneMCXVII/ZaneMCXVII** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +18,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
