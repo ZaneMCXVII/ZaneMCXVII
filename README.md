@@ -1,7 +1,7 @@
 ## Hello
 
 Most of what I do (approximately nothing) is on [Codeberg](https://codeberg.org/Zane1117) now.
-Please go there.
+Most of nothing is still nothing though, so you won't find much.
 
 
 My projects:
